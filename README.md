@@ -1,4 +1,4 @@
-` `MoodMap Cultural-Context SMS Workflow – User Interaction Overview
+MoodMap Cultural-Context SMS Workflow – User Interaction Overview
 
 This workflow lets a user:
 
